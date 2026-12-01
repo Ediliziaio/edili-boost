@@ -1,3 +1,4 @@
+import { verticalLandingPages } from "../src/data/verticalLandingPages.shared.js";
 import { servicePage, serviceBodyHtml, serviceFaqs, blogPage, blogPathsHtml, blogFaqs } from "../src/data/marketingEditorialPages.js";
 import { renderPriorityPaths } from "../src/data/render-priority-paths.mjs";
 import { selectRelatedPosts } from "../src/data/relatedPosts.js";
@@ -214,66 +215,10 @@ const staticRoutes = [
     keywords: pageKeywords.tetti,
     h1: "Marketing per tetti e coperture",
   },
-  {
-    path: "/settori/imprese-edili",
-    title: "Marketing per Imprese Edili | Clienti Qualificati",
-    description: "Marketing per imprese edili a provvigione: lead qualificati, preventivi reali e clienti pronti per cantieri, ristrutturazioni, infissi e impianti.",
-    keywords: ["marketing per imprese edili", "marketing edilizia", "lead generation imprese edili", "clienti per impresa edile", "pubblicita impresa edile"],
-    h1: "Marketing per imprese edili che vogliono clienti veri, non solo visibilità",
-    links: [
-      { href: "/settori/serramenti", label: "Marketing Serramenti" },
-      { href: "/settori/ristrutturazioni", label: "Marketing Ristrutturazioni" },
-      { href: "/settori/fotovoltaico", label: "Marketing Fotovoltaico" },
-    ],
-  },
-  {
-    path: "/settori/infissi",
-    title: "Marketing Infissi | Lead per Aziende di Infissi",
-    description: "Marketing per aziende di infissi e showroom: appuntamenti qualificati, campagne geolocalizzate e sistema a provvigione sulle vendite chiuse.",
-    keywords: ["marketing infissi", "marketing per infissi", "marketing aziende infissi", "marketing per aziende di infissi", "lead generation infissi", "clienti per infissi"],
-    h1: "Marketing per infissi: porta in showroom persone pronte a cambiare finestre",
-    links: [
-      { href: "/settori/serramenti", label: "Marketing Serramenti" },
-      { href: "/settori/finestre", label: "Marketing Finestre" },
-      { href: "/blog/30-richieste-preventivi-qualificati-infissi-fotovoltaico-edilizia-2026", label: "30 richieste qualificate al mese" },
-    ],
-  },
-  {
-    path: "/settori/finestre",
-    title: "Marketing Finestre | Clienti per Vendita Finestre",
-    description: "Marketing per aziende che vendono finestre, infissi e serramenti: lead qualificati, posizionamento locale e campagne orientate a preventivi reali.",
-    keywords: ["marketing finestre", "pubblicita finestre", "vendere finestre online", "clienti per finestre", "lead generation finestre", "marketing serramenti finestre"],
-    h1: "Marketing finestre: intercetta chi deve sostituire gli infissi prima dei tuoi concorrenti",
-    links: [
-      { href: "/settori/infissi", label: "Marketing Infissi" },
-      { href: "/settori/serramenti", label: "Marketing Serramenti" },
-      { href: "/blog/preventivi-edilizia-come-presentarli-chiudere-vendita", label: "Presentare preventivi che chiudono" },
-    ],
-  },
-  {
-    path: "/settori/idraulici",
-    title: "Marketing Idraulici | Lead per Idraulica e Termoidraulica",
-    description: "Marketing per idraulici e aziende termoidrauliche: clienti qualificati per caldaie, pompe di calore, climatizzazione, impianti e manutenzioni.",
-    keywords: ["marketing idraulici", "marketing per idraulici", "lead generation idraulici", "clienti per idraulici", "marketing idraulica", "marketing termoidraulici"],
-    h1: "Marketing per idraulici: richieste qualificate per lavori ad alto valore",
-    links: [
-      { href: "/settori/impiantisti", label: "Marketing Impiantisti" },
-      { href: "/settori/fotovoltaico", label: "Marketing Fotovoltaico" },
-      { href: "/settori/imprese-edili", label: "Marketing Imprese Edili" },
-    ],
-  },
-  {
-    path: "/settori/coperture",
-    title: "Marketing Coperture | Lead per Tetti e Impermeabilizzazioni",
-    description: "Marketing per aziende di coperture, tetti e impermeabilizzazioni: lead qualificati per rifacimento tetti, isolamento e lavori ad alto ticket.",
-    keywords: ["marketing coperture", "marketing tetti", "lead generation tetti", "clienti rifacimento tetto", "marketing impermeabilizzazioni", "clienti per aziende tetti"],
-    h1: "Marketing per coperture: più richieste per tetti, isolamento e impermeabilizzazioni",
-    links: [
-      { href: "/settori/tetti", label: "Marketing Tetti" },
-      { href: "/settori/ristrutturazioni", label: "Marketing Ristrutturazioni" },
-      { href: "/blog/case-study-impresa-ristrutturazioni-triplicato-fatturato-8-mesi", label: "Case study ristrutturazioni" },
-    ],
-  },
+  ...Object.values(verticalLandingPages).map(page => ({
+    path: '/settori/' + page.slug, title: page.title, description: page.description,
+    keywords: page.keywords, h1: page.h1, lastmod: '2026-12-01',
+  })),
   {
     path: "/grazie",
     title: "Grazie — Richiesta ricevuta",
@@ -568,6 +513,18 @@ const authorFooter = `
         founder e CEO di AEDIX.
       </p>`;
 
+function verticalLandingHtml(page) {
+  const list = items => '<ul>' + items.map(item => '<li>' + esc(item) + '</li>').join('') + '</ul>';
+  return '<p>' + esc(page.lead) + '</p><p>' + esc(page.proof) + '</p>'
+    + '<h2>Cosa blocca la crescita</h2>' + list(page.painPoints)
+    + '<h2>Come ti posizioniamo</h2>' + page.systemSteps.map(step => '<h3>' + esc(step.title) + '</h3><p>' + esc(step.text) + '</p>').join('')
+    + '<section><h2>' + esc(page.brief.title) + '</h2><p>' + esc(page.brief.intro) + '</p>'
+    + '<h3>Le informazioni da preparare</h3>' + list(page.brief.inputs)
+    + '<h3>I numeri da seguire</h3>' + list(page.brief.metrics)
+    + '<h3>Un esempio di percorso</h3><p>' + esc(page.brief.example) + '</p></section>'
+    + '<p><a href="/#candidati">Candidati ora</a> · <a href="/casi-studio">Vedi casi studio</a></p>';
+}
+
 function fallbackContent(route) {
   if (route.articleContent) {
     return `
@@ -679,6 +636,17 @@ async function main() {
 
   const blogLinks = posts.map((post) => ({ href: `/blog/${post.slug}`, label: post.title }));
   const routes = staticRoutes.map((route) => {
+    const vertical = Object.values(verticalLandingPages).find(page => route.path === '/settori/' + page.slug);
+    if (vertical) return {
+      ...route, editorialContent: verticalLandingHtml(vertical), faqs: vertical.faq,
+      links: vertical.related,
+      jsonLd: [organizationSchema(), websiteSchema(),
+        breadcrumbSchema([{name: 'Home', url: siteUrl}, {name: vertical.eyebrow, url: canonicalFor(route.path)}]),
+        {'@context': 'https://schema.org', '@type': 'Service', name: vertical.title,
+          description: vertical.description, url: canonicalFor(route.path),
+          provider: {'@type': 'Organization', name: 'Marketing Edile', url: siteUrl}},
+        faqPageSchema(vertical.faq)],
+    };
     if ([seoConsulting.path, "/servizi", "/blog", "/", "/ecosistema/edilizia-in-cloud", "/ecosistema/gestionale-edilizia", "/ecosistema/crm-preventivi-cantieri"].includes(route.path)) {
       route = { ...route, lastmod: "2026-10-24" };
     }

@@ -1,3 +1,4 @@
+import { verticalLandingPages } from "./verticalLandingPages.shared.js";
 import { servicePage, serviceFaqs } from "./marketingEditorialPages.js";
 // FAQ + intro per pagina - fonte unica condivisa tra il prerender SEO
 // (scripts/prerender-seo.mjs) e i componenti React (VerticalLanding, pagine statiche).
@@ -30,56 +31,8 @@ export const pageFaqs = {
       }
     ]
   },
-  "/settori/infissi": {
-    "intro": "Marketing Edile è l'agenzia specializzata nel portare clienti alle aziende di infissi e agli showroom. Con campagne a risposta diretta su Meta e Google generiamo richieste di preventivo per infissi in PVC, alluminio e legno da privati pronti a sostituire i vecchi serramenti nella tua area, gestendo lead e follow-up al posto tuo.",
-    "faqs": [
-      {
-        "question": "Come trovo clienti per la mia azienda di infissi?",
-        "answer": "Devi farti trovare da chi sta già pensando di cambiare gli infissi, quando lo sta pensando. Marketing Edile crea campagne mirate sul tuo territorio, porta l'utente su una pagina costruita per far chiedere il preventivo e gestisce il primo contatto, consegnandoti appuntamenti con persone motivate e non semplici clic."
-      },
-      {
-        "question": "Quanto budget serve per pubblicizzare un'azienda di infissi?",
-        "answer": "Il budget lo decidi tu ed è il tuo unico investimento: Marketing Edile non chiede canone fisso né anticipo, guadagna solo a provvigione sulle vendite. Per un'azienda di infissi conviene partire con una cifra sostenibile, misurare il costo per appuntamento e aumentarla quando i preventivi iniziano a chiudersi."
-      },
-      {
-        "question": "Conviene pagare il marketing solo a provvigione per gli infissi?",
-        "answer": "Per un'azienda di infissi conviene perché il valore medio di una commessa copre facilmente la provvigione, e paghi solo a vendita conclusa. Rescissione libera, zero penali: se in un periodo non generiamo contratti firmati, non ti costiamo nulla. È il modello con cui abbiamo generato oltre 60 milioni di fatturato per i partner."
-      },
-      {
-        "question": "Come aumento le richieste di preventivo per infissi in PVC e alluminio?",
-        "answer": "Punta sui benefici che il cliente cerca davvero: bollette più basse, isolamento acustico, bonus fiscali. Costruiamo annunci e video su questi temi, portiamo il contatto a lasciare i dati e lo richiamiamo subito. I primi lead qualificati arrivano in 3-4 settimane, con risultati sul fatturato in 60-90 giorni."
-      },
-      {
-        "question": "Meglio Google Ads o Facebook per vendere infissi?",
-        "answer": "Servono entrambi: Google intercetta chi cerca già infissi e ha intenzione d'acquisto immediata, Meta crea domanda in chi non stava ancora cercando ma ne ha bisogno. Marketing Edile gestisce i due canali insieme, sposta il budget dove rende di più e ti manda un report settimanale con i KPI reali."
-      }
-    ]
-  },
-  "/settori/finestre": {
-    "intro": "Marketing Edile porta clienti alle aziende che vendono e installano finestre. Con campagne Meta Ads e Google Ads a risposta diretta generiamo richieste di preventivo per la sostituzione delle finestre da proprietari di casa nella tua zona, gestendo la qualifica dei lead e il follow-up fino all'appuntamento in showroom o sopralluogo.",
-    "faqs": [
-      {
-        "question": "Come trovo clienti che vogliono cambiare le finestre?",
-        "answer": "Intercettiamo chi ha finestre vecchie, spifferi o bollette alte e sta valutando la sostituzione. Le campagne di Marketing Edile mostrano il risparmio concreto e i bonus disponibili, portano l'utente a chiedere il preventivo e lo richiamano subito, così ricevi appuntamenti con persone pronte a comprare finestre e non semplici curiosi."
-      },
-      {
-        "question": "Quanto costa la pubblicità per vendere finestre?",
-        "answer": "Con Marketing Edile paghi solo il budget pubblicitario, che è tuo: niente canone, niente setup, solo provvigione sulle vendite chiuse. Per la vendita di finestre conviene partire con una spesa giornaliera contenuta, misurare quanti preventivi genera e aumentarla progressivamente man mano che il costo per contratto firmato si dimostra sostenibile."
-      },
-      {
-        "question": "La formula a provvigione funziona per chi vende finestre?",
-        "answer": "Funziona perché una fornitura di finestre vale mediamente diverse migliaia di euro, quindi la provvigione incide poco sul margine e la paghi solo quando incassi. Se non vendi, non paghi, e puoi interrompere senza penali. Il rischio è nostro: portarti clienti che firmano è il nostro stesso interesse."
-      },
-      {
-        "question": "Perché a primavera ho tante richieste di finestre e poi si fermano?",
-        "answer": "La domanda per le finestre è stagionale, ma con la pubblicità la puoi generare tutto l'anno. Marketing Edile mantiene un flusso costante di preventivi anche nei mesi lenti spostando budget e messaggi (bonus in scadenza, comfort invernale, preparazione all'estate), così non dipendi più dal passaparola e dai picchi stagionali."
-      },
-      {
-        "question": "Come faccio più preventivi per la sostituzione finestre?",
-        "answer": "Un'offerta chiara e una risposta immediata al contatto fanno la differenza. Scriviamo annunci sui benefici (meno freddo, meno rumore, meno bolletta, detrazione fiscale), portiamo l'utente a lasciare i dati e lo richiamiamo in pochi minuti. In 3-4 settimane arrivano i primi appuntamenti utili per il preventivo."
-      }
-    ]
-  },
+  "/settori/infissi": { intro: verticalLandingPages["infissi"].lead, faqs: verticalLandingPages["infissi"].faq },
+  "/settori/finestre": { intro: verticalLandingPages["finestre"].lead, faqs: verticalLandingPages["finestre"].faq },
   "/settori/ristrutturazioni": {
     "intro": "Marketing Edile è l'agenzia di marketing per imprese di ristrutturazione che vogliono cantieri più grandi e clienti migliori. Con campagne a risposta diretta su Meta e Google generiamo richieste per ristrutturazioni di case e appartamenti da privati pronti a partire, filtriamo i perditempo e ti consegniamo sopralluoghi con committenti realmente decisi a ristrutturare.",
     "faqs": [
@@ -155,31 +108,7 @@ export const pageFaqs = {
       }
     ]
   },
-  "/settori/idraulici": {
-    "intro": "Marketing Edile è l'agenzia di marketing per idraulici e termoidraulici. Con campagne Meta Ads e Google Ads a risposta diretta generiamo richieste di preventivo per sostituzione caldaie, pompe di calore e rifacimento impianti idraulici da proprietari di casa della tua zona, gestendo qualifica e follow-up dei lead fino al sopralluogo.",
-    "faqs": [
-      {
-        "question": "Come trovo clienti per la mia attività di idraulico?",
-        "answer": "Ti facciamo intercettare chi deve sostituire la caldaia, installare una pompa di calore o rifare l'impianto, proprio quando lo cerca. Marketing Edile crea campagne locali per termoidraulici, porta il contatto su una pagina dedicata al preventivo e lo qualifica sul tipo di intervento, così ricevi sopralluoghi con clienti pronti a decidere."
-      },
-      {
-        "question": "Quanto costa fare pubblicità per un idraulico?",
-        "answer": "Con Marketing Edile paghi solo il budget pubblicitario, che è tuo: niente canone, niente anticipo, solo provvigione sui lavori chiusi. Per un termoidraulico conviene concentrare il budget sugli interventi a valore alto, come pompe di calore e caldaie a condensazione, e scalarlo quando i preventivi iniziano a trasformarsi in contratti."
-      },
-      {
-        "question": "Conviene pagare a provvigione per vendere caldaie e pompe di calore?",
-        "answer": "Sì, perché la sostituzione di una caldaia o l'installazione di una pompa di calore valgono migliaia di euro, quindi la provvigione la paghi solo a vendita conclusa e incide poco sul margine. Se non chiudiamo lavori, non ci paghi, con rescissione libera e zero penali. Il rischio è nostro."
-      },
-      {
-        "question": "Come genero richieste per la sostituzione della caldaia?",
-        "answer": "Comunicando ciò che spinge il cliente: caldaia vecchia che consuma, bonus in scadenza, obbligo di adeguamento. Marketing Edile costruisce annunci su questi temi, porta il contatto a chiedere il preventivo e lo richiama entro pochi minuti, quando l'urgenza è ancora alta. I primi lead qualificati arrivano in 3-4 settimane."
-      },
-      {
-        "question": "Come sfrutto gli incentivi sulle pompe di calore per avere più clienti?",
-        "answer": "Gli incentivi sono la leva perfetta per generare domanda. Creiamo campagne che spiegano quanto il cliente può risparmiare con detrazioni e bonus sulla pompa di calore, portiamo il contatto a lasciare i dati e lo qualifichiamo su immobile e impianto esistente, così parli solo con chi ha davvero i requisiti per installare."
-      }
-    ]
-  },
+  "/settori/idraulici": { intro: verticalLandingPages["idraulici"].lead, faqs: verticalLandingPages["idraulici"].faq },
   "/settori/tetti": {
     "intro": "Marketing Edile porta clienti alle aziende specializzate nel rifacimento tetti. Con campagne a risposta diretta su Meta e Google generiamo richieste di preventivo per rifacimento e ristrutturazione tetti da proprietari di case e capannoni della tua zona, filtriamo i contatti e ti consegniamo sopralluoghi con committenti pronti a intervenire sulla copertura.",
     "faqs": [
@@ -205,56 +134,8 @@ export const pageFaqs = {
       }
     ]
   },
-  "/settori/coperture": {
-    "intro": "Marketing Edile è l'agenzia di marketing per aziende di coperture, impermeabilizzazioni e isolamento. Con campagne Meta Ads e Google Ads a risposta diretta generiamo richieste di preventivo per rifacimento coperture, guaine e cappotti isolanti da proprietari di immobili e capannoni della tua zona, gestendo qualifica e follow-up dei lead fino al sopralluogo.",
-    "faqs": [
-      {
-        "question": "Come trovo clienti per la mia azienda di coperture e impermeabilizzazioni?",
-        "answer": "Ti facciamo trovare da chi ha coperture da rifare, guaine rovinate o problemi di isolamento, quando cerca una soluzione. Marketing Edile crea campagne locali mirate su privati e proprietari di capannoni, porta il contatto su una landing dedicata al preventivo e lo qualifica su tipo di intervento e urgenza, consegnandoti sopralluoghi concreti."
-      },
-      {
-        "question": "Quanto costa fare pubblicità per un'azienda di impermeabilizzazioni?",
-        "answer": "Con Marketing Edile paghi solo il budget pubblicitario: niente canone, niente anticipo, provvigione unicamente sui lavori chiusi. Nelle coperture il ticket medio è alto, quindi bastano pochi cantieri per ripagare l'investimento: conviene iniziare con un budget sostenibile e scalarlo quando i sopralluoghi cominciano a trasformarsi in contratti firmati."
-      },
-      {
-        "question": "Il modello a provvigione conviene per chi fa coperture e cappotti?",
-        "answer": "Conviene perché rifacimento coperture e cappotti isolanti valgono spesso decine di migliaia di euro, quindi la provvigione su una commessa ripaga il lavoro e la paghi solo a lavoro concluso. Zero canoni, rescissione libera, nessuna penale: se non generiamo lavori chiusi, non ci paghi. Il rischio d'impresa lo prendiamo noi."
-      },
-      {
-        "question": "Come intercetto i clienti con problemi di infiltrazioni sulla copertura?",
-        "answer": "Le infiltrazioni e i problemi di isolamento creano urgenza. Marketing Edile costruisce annunci che parlano a chi ha perdite, condensa o dispersioni di calore, porta il contatto a chiedere subito un sopralluogo e lo richiama in pochi minuti, così arrivi prima della concorrenza mentre il cliente è ancora deciso a intervenire."
-      },
-      {
-        "question": "Come genero richieste per cappotto termico e isolamento?",
-        "answer": "Puntando su risparmio in bolletta, comfort e incentivi disponibili sul cappotto. Creiamo campagne e video su questi benefici, portiamo il contatto a lasciare i dati e lo qualifichiamo su immobile e tipo di intervento, così parli solo con chi ha i requisiti. I primi lead qualificati arrivano in 3-4 settimane."
-      }
-    ]
-  },
-  "/settori/imprese-edili": {
-    "intro": "Marketing Edile è l'agenzia di marketing per imprese edili generali che vogliono cantieri più grandi e continuità di lavoro. Con campagne a risposta diretta su Meta e Google generiamo richieste per costruzioni, ristrutturazioni e opere edili da committenti privati e aziende della tua zona, filtriamo i perditempo e ti consegniamo sopralluoghi con clienti seri.",
-    "faqs": [
-      {
-        "question": "Come trovo nuovi clienti per la mia impresa edile?",
-        "answer": "Ti facciamo intercettare committenti che stanno pianificando un cantiere ora, non chi guarda per curiosità. Marketing Edile crea campagne mirate sul tuo territorio, porta il contatto su una pagina che mostra i tuoi lavori e il tuo metodo, e lo qualifica su budget e tempistiche, così ricevi sopralluoghi con clienti concreti."
-      },
-      {
-        "question": "Quanto deve investire un'impresa edile in pubblicità?",
-        "answer": "Il budget pubblicitario è tuo ed è l'unico costo: Marketing Edile lavora solo a provvigione sulle commesse chiuse, senza canone né setup. Data la stagionalità dell'edilizia, conviene mantenere il budget costante tutto l'anno per non fermare la pipeline e scalarlo quando i sopralluoghi iniziano a trasformarsi in contratti firmati."
-      },
-      {
-        "question": "Conviene il marketing a provvigione per un'impresa edile?",
-        "answer": "Sì: le commesse edili valgono spesso decine o centinaia di migliaia di euro, quindi la provvigione su un solo cantiere ripaga ampiamente il lavoro e la paghi solo a commessa acquisita. Zero canoni, rescissione libera, nessuna penale. È il modello con cui abbiamo generato oltre 60 milioni di fatturato per 47 aziende partner."
-      },
-      {
-        "question": "Come garantisco continuità di cantieri alla mia impresa edile?",
-        "answer": "Con un flusso costante di richieste, invece di dipendere dal passaparola. Marketing Edile mantiene le campagne attive tutto l'anno, alimenta la tua pipeline di sopralluoghi e ti manda un report settimanale con i KPI reali, così sai sempre quante commesse hai in arrivo e puoi programmare squadre e mezzi senza buchi."
-      },
-      {
-        "question": "Come evito committenti che perdono tempo e non firmano?",
-        "answer": "Filtrando i contatti prima del sopralluogo. Marketing Edile costruisce annunci che parlano a chi cerca affidabilità e non solo il prezzo più basso, e qualifica i lead su budget, tipo di opera e tempistiche. Così eviti di sprecare giornate in sopralluoghi inutili e parli solo con committenti realmente decisi a partire."
-      }
-    ]
-  },
+  "/settori/coperture": { intro: verticalLandingPages["coperture"].lead, faqs: verticalLandingPages["coperture"].faq },
+  "/settori/imprese-edili": { intro: verticalLandingPages["imprese-edili"].lead, faqs: verticalLandingPages["imprese-edili"].faq },
   "/servizi": { intro: servicePage.intro, faqs: serviceFaqs },
   "/prezzi": {
     "intro": "Marketing Edile® ha un modello di prezzo unico nel settore: lavoriamo solo a provvigione sulle vendite realmente chiuse. Zero canone fisso, zero anticipo, zero setup. Se non generiamo vendite, non paghi. Un modello a percentuale pensato per allineare al 100% i nostri interessi ai tuoi.",

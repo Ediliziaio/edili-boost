@@ -99,6 +99,21 @@ export default function VerticalLanding({ pageKey }: VerticalLandingProps) {
           </div>
         </section>
 
+        <section className="container py-14" aria-labelledby="preparare-campagna">
+          <div className="max-w-4xl">
+            <h2 id="preparare-campagna" className="text-3xl font-black text-foreground">{page.brief.title}</h2>
+            <p className="mt-5 text-lg leading-relaxed text-muted-foreground">{page.brief.intro}</p>
+            <h3 className="mt-8 text-xl font-bold text-foreground">Le informazioni da preparare</h3>
+            <ul className="mt-4 list-disc space-y-3 pl-6 text-muted-foreground">{page.brief.inputs.map(item => <li key={item} className="leading-relaxed">{item}</li>)}</ul>
+            <h3 className="mt-8 text-xl font-bold text-foreground">I numeri da seguire</h3>
+            <ul className="mt-4 list-disc space-y-3 pl-6 text-muted-foreground">{page.brief.metrics.map(item => <li key={item} className="leading-relaxed">{item}</li>)}</ul>
+            <div className="mt-8 rounded-xl border border-border bg-card p-6">
+              <h3 className="text-xl font-bold text-foreground">Un esempio di percorso</h3>
+              <p className="mt-3 leading-relaxed text-muted-foreground">{page.brief.example}</p>
+            </div>
+          </div>
+        </section>
+
         <section className="container py-16">
           <div className="grid gap-10 lg:grid-cols-[1fr_360px]">
             <div>
