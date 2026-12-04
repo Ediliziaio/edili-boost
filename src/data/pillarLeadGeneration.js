@@ -48,7 +48,7 @@ export const pillarLeadGeneration = {
   <li><strong>Tempistica:</strong> vuole partire entro un orizzonte definito, non "un giorno, forse".</li>
 </ul>
 
-<p>Il sistema in 6 fasi per arrivare a un flusso costante di richieste con queste caratteristiche l'abbiamo descritto in dettaglio in <a href="/blog/30-richieste-preventivi-qualificati-infissi-fotovoltaico-edilizia-2026">30 richieste di preventivi qualificati al mese</a>: qui vediamo l'architettura completa.</p>
+<p>Il sistema in 6 fasi per arrivare a un flusso costante di richieste con queste caratteristiche l'abbiamo descritto in dettaglio in <a href="/blog/30-richieste-preventivi-qualificati-infissi-fotovoltaico-edilizia-2026">qualificare le richieste di preventivo</a>: qui vediamo l'architettura completa.</p>
 
 <h2>Pezzo 1 — L'offerta: perché uno dovrebbe scegliere te</h2>
 

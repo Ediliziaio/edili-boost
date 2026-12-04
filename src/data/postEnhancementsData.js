@@ -1,34 +1,26 @@
 // Generato dai batch /tmp/enh*.json — 21 articoli.
 export const enhancementsData = {
   "30-richieste-preventivi-qualificati-infissi-fotovoltaico-edilizia-2026": {
-    "answer": "Ottenere 30 richieste di preventivi qualificati al mese è realistico per un'azienda di infissi, fotovoltaico o edilizia, ma solo con un sistema in 6 fasi: campagne mirate, prequalifica automatica, chiamata di filtro, sopralluogo consulenziale, follow-up e misurazione. Con questo metodo i primi contatti qualificati arrivano in 3-4 settimane e l'impatto sul fatturato si vede in 60-90 giorni.",
-    "faqs": [
-      {
-        "question": "Quanto budget pubblicitario serve per ricevere 30 preventivi qualificati al mese?",
-        "answer": "Dipende da zona, prodotto e stagione, quindi diffida di chi ti dà una cifra prima di aver visto i tuoi numeri. Il budget resta sul tuo account pubblicitario e si scala a passi: si parte con una cifra sostenibile, si misura il costo per contratto firmato e si aumenta solo quando il sopralluogo chiude. Il numero che conta è il costo per contratto, non il costo per contatto."
-      },
-      {
-        "question": "In quanto tempo si arriva a 30 richieste di preventivo al mese?",
-        "answer": "Con il sistema in 6 fasi le prime richieste qualificate arrivano in 3-4 settimane, il tempo necessario perché le campagne raccolgano dati e il filtro di prequalifica elimini i curiosi. L'obiettivo delle 30 richieste mensili si costruisce nei 60-90 giorni successivi, quando il processo è a regime e si può alzare il budget senza abbassare la qualità dei contatti."
-      },
-      {
-        "question": "Quante persone servono per gestire 30 richieste di preventivo al mese?",
-        "answer": "Meno di quanto pensi, a patto che la prequalifica sia automatica. Con un modulo che filtra e un CRM che assegna i contatti, una persona dedicata alle chiamate di qualifica e uno o due tecnici commerciali per i sopralluoghi reggono 30 richieste mensili. Il problema nasce quando il titolare richiama tutti personalmente: lì il collo di bottiglia sei tu, non il marketing."
-      },
-      {
-        "question": "Meglio Google Ads o Meta Ads per ricevere richieste di preventivo qualificate?",
-        "answer": "Entrambi, con ruoli diversi. Google intercetta chi sta già cercando \"preventivo infissi\" o \"impianto fotovoltaico\" nella tua zona: contatti caldi, volumi limitati. Meta crea domanda su chi non cerca ancora: volumi alti, qualità più bassa se manca il filtro. Per arrivare a 30 richieste qualificate al mese servono tutti e due, con la prequalifica che tiene fuori i perditempo da entrambi i canali."
-      },
-      {
-        "question": "Cosa distingue una richiesta di preventivo qualificata da un contatto generico?",
-        "answer": "Una richiesta è qualificata quando il cliente è proprietario dell'immobile, ha un'esigenza concreta con tempi definiti, un budget compatibile con il tuo ticket medio e accetta un sopralluogo. Un contatto generico è un nome e un telefono. Con commesse da 8.000 a 25.000 € tra infissi e fotovoltaico, fissare sopralluoghi con chi non è pronto a comprare è il costo nascosto più alto."
-      },
-      {
-        "question": "Come funziona il modello a provvigione per un sistema da 30 preventivi al mese?",
-        "answer": "Marketing Edile® non chiede canone fisso, anticipo né setup: viene pagata solo con una provvigione sulle vendite che chiudi grazie ai contatti generati, con rescissione libera. Il budget pubblicitario resta sul tuo account. Se le 30 richieste al mese non diventano contratti, l'agenzia non guadagna: per questo accetta al massimo 3 nuovi clienti al mese e seleziona chi ha struttura per vendere."
-      }
-    ]
-  },
+  "answer": "Una richiesta di preventivo è qualificata quando contiene informazioni sufficienti e il lavoro è compatibile con il servizio e il territorio dell’impresa. Un obiettivo numerico va verificato sui dati e sulla capacità commerciale, senza garanzie di volume.",
+  "faqs": [
+    {
+      "question": "Come qualificare una richiesta di preventivo in edilizia?",
+      "answer": "Verifica servizio, territorio, bisogno e informazioni necessarie per il prossimo passaggio. Distingui i dati indispensabili da quelli che richiedono un sopralluogo."
+    },
+    {
+      "question": "Trenta richieste al mese sono un risultato garantito?",
+      "answer": "No. È un possibile obiettivo da valutare sulla base di servizio, territorio, dati disponibili e capacità di presa in carico, non una promessa valida per tutte le imprese."
+    },
+    {
+      "question": "Come evitare doppioni nel conteggio delle richieste?",
+      "answer": "Collega messaggi e compilazioni riferiti allo stesso intervento, conservando i canali di provenienza. Controlla gli abbinamenti incerti prima di unire pratiche diverse."
+    },
+    {
+      "question": "Quali risultati bisogna misurare?",
+      "answer": "Separa richieste compatibili, appuntamenti svolti, proposte e contratti. Specifica periodo, costi inclusi e criteri usati per ogni passaggio."
+    }
+  ]
+},
   "acquisire-clienti-fotovoltaico-lead-generation-2026": {
     "answer": "Per acquisire clienti fotovoltaico nel 2027 collega servizio, territorio, qualifica e risultati, separando richieste, appuntamenti, proposte e contratti.",
     "faqs": [

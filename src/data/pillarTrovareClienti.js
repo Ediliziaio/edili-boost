@@ -109,7 +109,7 @@ export const pillarTrovareClienti = {
 <ul>
   <li><strong>Attivare la pubblicità senza sistema dietro:</strong> campagne che portano contatti a un telefono che non risponde o a preventivi che partono dopo dieci giorni. Prima il processo, poi il traffico.</li>
   <li><strong>Giudicare un canale in due settimane:</strong> ogni canale ha i suoi tempi — Google Ads settimane, SEO mesi, partnership trimestri. Cambiare tutto ogni mese equivale a non fare nulla.</li>
-  <li><strong>Contatti generici invece che qualificati:</strong> "più contatti" non è l'obiettivo. L'obiettivo sono richieste con zona, tipo di lavoro e budget compatibili. Il sistema di qualificazione conta quanto la campagna: ne parliamo in <a href="/blog/30-richieste-preventivi-qualificati-infissi-fotovoltaico-edilizia-2026">30 richieste qualificate al mese</a>.</li>
+  <li><strong>Contatti generici invece che qualificati:</strong> "più contatti" non è l'obiettivo. L'obiettivo sono richieste con zona, tipo di lavoro e budget compatibili. Il sistema di qualificazione conta quanto la campagna: ne parliamo in <a href="/blog/30-richieste-preventivi-qualificati-infissi-fotovoltaico-edilizia-2026">qualificare le richieste commerciali</a>.</li>
   <li><strong>Delegare a chi non conosce il settore:</strong> un'agenzia generalista tratta l'impresa edile come una pizzeria. I cicli di vendita lunghi, la stagionalità, i bonus fiscali, il sopralluogo: o li conosci, o bruci il budget. Come valutare un partner: <a href="/blog/come-scegliere-agenzia-marketing-azienda-edile-2026">scegliere l'agenzia giusta</a>.</li>
 </ul>
 
