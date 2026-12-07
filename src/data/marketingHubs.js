@@ -153,7 +153,6 @@ export const marketingHubs = {
       { label: "Marketing fotovoltaico: clienti qualificati", href: "/blog/marketing-fotovoltaico-clienti-qualificati-2026" },
       { label: "Clienti fotovoltaico senza dipendere dai portali", href: "/blog/clienti-fotovoltaico-senza-portali-lead" },
       { label: "Il futuro del fotovoltaico in Italia: come trovare clienti", href: "/blog/futuro-fotovoltaico-italia-acquisire-clienti-2026-2027" },
-      { label: "AI per fotovoltaico: sopralluoghi e pratiche", href: "/blog/ai-fotovoltaico-sopralluoghi-pratiche" },
     ],
   },
 

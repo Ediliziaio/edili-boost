@@ -192,7 +192,7 @@ const staticRoutes = [
     links: [
       { href: "https://www.ediliziaincloud.com/", label: "Edilizia in Cloud" },
       { href: "https://www.ediliziaincloud.com/funzionalita", label: "Funzionalità Edilizia in Cloud" },
-      { href: "/blog/gestionale-edilizia-lead-preventivi-cantieri", label: "Gestionale edilizia: lead, preventivi e cantieri" },
+      { href: "https://www.ediliziaincloud.com/blog/crm-edilizia-gestire-lead-preventivi-follow-up/", label: "Gestionale edilizia: lead, preventivi e cantieri" },
       { href: "/blog/crm-edilizia-non-perdere-lead-marketing", label: "CRM edilizia e lead marketing" },
     ],
   })),

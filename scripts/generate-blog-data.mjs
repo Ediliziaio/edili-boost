@@ -35,7 +35,7 @@ const { blogPosts } = await import(pathToFileURL(bundleFile).href);
 const { rewrittenPosts } = await import(pathToFileURL(path.join(root, "src/data/rewrittenPosts.js")).href);
 const { aeoPosts, aeoFaqs } = await import(pathToFileURL(path.join(root, "src/data/aeoPosts.js")).href);
 const { rewrittenFaqs } = await import(pathToFileURL(path.join(root, "src/data/rewrittenPosts.js")).href);
-const { postAccorpati } = await import(pathToFileURL(path.join(root, "src/data/postAccorpati.js")).href);
+const { postAccorpati, postTrasferiti } = await import(pathToFileURL(path.join(root, "src/data/postAccorpati.js")).href);
 const { enhanceContent, getPostFaqs } = await import(pathToFileURL(path.join(root, "src/data/postEnhancements.js")).href);
 
 const toIso = (value) => {
@@ -70,7 +70,7 @@ const toPostDB = (p) => ({
 const rawSources = [...rewrittenPosts, ...aeoPosts, ...blogPosts];
 const bySlug = new Map();
 for (const p of rawSources) {
-  if (p && p.status === "published" && p.slug && !postAccorpati[p.slug] && !bySlug.has(p.slug)) {
+  if (p && p.status === "published" && p.slug && !postAccorpati[p.slug] && !postTrasferiti[p.slug] && !bySlug.has(p.slug)) {
     bySlug.set(p.slug, p);
   }
 }
@@ -79,8 +79,8 @@ const allPosts = Array.from(bySlug.values())
   .sort((a, b) => new Date(toIso(b.published_at) ?? 0).getTime() - new Date(toIso(a.published_at) ?? 0).getTime())
   .map(toPostDB);
 
-if (allPosts.length < 90) {
-  throw new Error(`generate-blog-data: solo ${allPosts.length} post trovati — atteso ~97. Controllare le fonti dati.`);
+if (allPosts.length < 75) {
+  throw new Error(`generate-blog-data: solo ${allPosts.length} post trovati — atteso ~83 (dopo gli accorpamenti e i trasferimenti del 07/12/2026). Controllare le fonti dati.`);
 }
 
 await rm(outDir, { recursive: true, force: true });

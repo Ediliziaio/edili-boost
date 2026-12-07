@@ -222,7 +222,7 @@ export default function EdiliziaCloudLanding({ pageKey }: EdiliziaCloudLandingPr
             <h2 className="text-3xl font-black text-foreground">Articoli collegati</h2>
             <div className="mt-6 grid gap-4 md:grid-cols-2">
               {[
-                ["Gestionale edilizia: lead, preventivi e cantieri", "/blog/gestionale-edilizia-lead-preventivi-cantieri"],
+                ["Marketing Edile ed Edilizia in Cloud", "/blog/marketing-edile-edilizia-in-cloud-ecosistema"],
                 ["CRM edilizia e lead marketing", "/blog/crm-edilizia-non-perdere-lead-marketing"],
                 ["Preventivi edilizia software", "/blog/preventivi-edilizia-software-follow-up"],
                 ["Controllo margini cantiere", "/blog/controllo-margini-cantiere-marketing-edile"],
