@@ -9,6 +9,10 @@
       "permanent": true
     },
     { "source": "/home", "destination": "/", "permanent": true },
+    { "source": "/blog/lead-generation-edilizia-guida-completa", "destination": "/blog/lead-generation-settore-edile-guida-2026", "permanent": true },
+    { "source": "/blog/lead-generation-edilizia-guida-completa/", "destination": "/blog/lead-generation-settore-edile-guida-2026", "permanent": true },
+    { "source": "/blog/social-media-imprese-edili-strategia-instagram-facebook", "destination": "/blog/social-media-marketing-imprese-edili-facebook-instagram", "permanent": true },
+    { "source": "/blog/social-media-imprese-edili-strategia-instagram-facebook/", "destination": "/blog/social-media-marketing-imprese-edili-facebook-instagram", "permanent": true },
     { "source": "/metodo-base", "destination": "/offerta", "permanent": true },
     { "source": "/metodo-base/", "destination": "/offerta", "permanent": true },
     { "source": "/hello-world", "destination": "/blog", "permanent": true },

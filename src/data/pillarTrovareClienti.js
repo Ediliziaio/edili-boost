@@ -81,7 +81,7 @@ export const pillarTrovareClienti = {
 
 <h3>Meta (Facebook e Instagram): creare la domanda nella tua zona</h3>
 
-<p>Su Meta il cliente non sta cercando: sta scorrendo. Le campagne funzionano quindi in modo diverso — intercettano chi sta <em>pensando</em> di ristrutturare, cambiare gli infissi, rifare il tetto, e lo trasformano in una richiesta con un'offerta chiara (sopralluogo gratuito, preventivo dettagliato, guida ai bonus). I contenuti che convertono sono sempre gli stessi: <strong>foto e video veri dei cantieri</strong>, prima/dopo, la squadra al lavoro. Il vantaggio di Meta è il costo per contatto generalmente più basso di Google; lo svantaggio è che i contatti vanno qualificati meglio, perché la richiesta nasce dall'impulso. Approfondimento: <a href="/blog/social-media-imprese-edili-strategia-instagram-facebook">la strategia social per imprese edili</a>.</p>
+<p>Su Meta il cliente non sta cercando: sta scorrendo. Le campagne funzionano quindi in modo diverso — intercettano chi sta <em>pensando</em> di ristrutturare, cambiare gli infissi, rifare il tetto, e lo trasformano in una richiesta con un'offerta chiara (sopralluogo gratuito, preventivo dettagliato, guida ai bonus). I contenuti che convertono sono sempre gli stessi: <strong>foto e video veri dei cantieri</strong>, prima/dopo, la squadra al lavoro. Il vantaggio di Meta è il costo per contatto generalmente più basso di Google; lo svantaggio è che i contatti vanno qualificati meglio, perché la richiesta nasce dall'impulso. Approfondimento: <a href="/blog/social-media-marketing-imprese-edili-facebook-instagram">la strategia social per imprese edili</a>.</p>
 
 <h3>Le partnership: il canale sottovalutato</h3>
 

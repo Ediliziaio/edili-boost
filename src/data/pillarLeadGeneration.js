@@ -60,7 +60,7 @@ export const pillarLeadGeneration = {
 
 <ul>
   <li><strong>Domanda esplicita (Google):</strong> intercetti chi sta già cercando — "rifacimento bagno [città]", "preventivo infissi". Contatti caldissimi, costo per clic più alto, risultati in settimane. La guida canale: <a href="/blog/google-ads-imprese-edili-guida-completa-2026">Google Ads per imprese edili</a>.</li>
-  <li><strong>Domanda latente (Meta - Facebook/Instagram):</strong> intercetti chi sta pensando al lavoro ma non ha ancora cercato. Costo per lead generalmente più basso, qualificazione più impegnativa, grande efficacia per infissi, fotovoltaico e ristrutturazioni "da desiderio". Approfondimento: <a href="/blog/social-media-imprese-edili-strategia-instagram-facebook">social media per imprese edili</a>.</li>
+  <li><strong>Domanda latente (Meta - Facebook/Instagram):</strong> intercetti chi sta pensando al lavoro ma non ha ancora cercato. Costo per lead generalmente più basso, qualificazione più impegnativa, grande efficacia per infissi, fotovoltaico e ristrutturazioni "da desiderio". Approfondimento: <a href="/blog/social-media-marketing-imprese-edili-facebook-instagram">social media per imprese edili</a>.</li>
   <li><strong>Canali organici (Google Business, SEO locale, recensioni, cantiere come media):</strong> costo per lead vicino allo zero, tempi lunghi, effetto cumulativo. Sono la base che abbassa il costo medio di tutto il sistema nel tempo.</li>
 </ul>
 

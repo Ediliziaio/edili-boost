@@ -28,7 +28,7 @@ export const servicePage = {
       title: "Campagne e gestione delle richieste",
       text: "Le attività pubblicitarie possono comprendere Meta Ads e Google Ads in base al progetto. La scelta del canale dipende dal servizio, dalla domanda, dai materiali disponibili e dal budget, non dal canale più di moda. Definiamo le pagine di destinazione e le aree geografiche pertinenti, poi osserviamo la qualità delle richieste insieme a chi le gestisce. Il budget pubblicitario è distinto dal compenso per il servizio. Restano da chiarire accessi, intestazione degli account, approvazioni e gestione dei dati. L’impresa deve poter ricostruire che cosa è stato pubblicato e quale passaggio commerciale è seguito a una richiesta.",
       items: ["Pianificazione e gestione delle campagne comprese nel progetto.", "Coerenza tra servizio, annuncio e pagina di destinazione.", "Definizione delle informazioni utili a qualificare una richiesta.", "Raccolta degli esiti commerciali per orientare le revisioni."],
-      links: [{ href: "/blog/lead-generation-edilizia-guida-completa", label: "Distingui contatti, richieste pertinenti e opportunità" }, { href: "/blog/google-ads-imprese-edili-guida-completa-2026", label: "Approfondisci il ruolo di Google Ads per l’impresa edile" }],
+      links: [{ href: "/blog/lead-generation-settore-edile-guida-2026", label: "Distingui contatti, richieste pertinenti e opportunità" }, { href: "/blog/google-ads-imprese-edili-guida-completa-2026", label: "Approfondisci il ruolo di Google Ads per l’impresa edile" }],
     },
     {
       title: "Come si lavora: quattro passaggi da rendere espliciti",
@@ -72,7 +72,7 @@ export const blogPaths = [
     title: "Acquisire richieste e valutarne la qualità",
     text: "Parti dal servizio che vuoi promuovere, poi collega canali, budget e gestione commerciale.",
     links: [
-      { href: "/blog/lead-generation-edilizia-guida-completa", label: "Dal contatto alla richiesta pertinente" },
+      { href: "/blog/lead-generation-settore-edile-guida-2026", label: "Dal contatto alla richiesta pertinente" },
       { href: "/blog/budget-marketing-edilizia-quanto-investire", label: "Preparare il budget di marketing" },
       { href: "/blog/google-ads-imprese-edili-guida-completa-2026", label: "Usare Google Ads nel percorso di acquisizione" },
     ],

@@ -223,7 +223,7 @@ export const marketingHubs = {
     spokes: [
       { label: "Migliori agenzie di marketing per il settore edile in Italia", href: "/blog/migliori-agenzie-marketing-edile" },
       { label: "Marketing imprese edili: clienti e preventivi", href: "/blog/marketing-imprese-edili-clienti-preventivi" },
-      { label: "Lead generation edilizia: guida completa", href: "/blog/lead-generation-edilizia-guida-completa" },
+      { label: "Lead generation edilizia: guida completa", href: "/blog/lead-generation-settore-edile-guida-2026" },
       { label: "Come scegliere l'agenzia di marketing edilizia", href: "/blog/agenzia-marketing-edilizia-come-scegliere" },
       { label: "Sito web azienda edile che genera clienti", href: "/blog/sito-web-azienda-edile-genera-clienti-2026" },
       { label: "Budget marketing edilizia: quanto investire", href: "/blog/budget-marketing-edilizia-quanto-investire" },

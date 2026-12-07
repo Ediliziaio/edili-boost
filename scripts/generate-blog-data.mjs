@@ -35,6 +35,7 @@ const { blogPosts } = await import(pathToFileURL(bundleFile).href);
 const { rewrittenPosts } = await import(pathToFileURL(path.join(root, "src/data/rewrittenPosts.js")).href);
 const { aeoPosts, aeoFaqs } = await import(pathToFileURL(path.join(root, "src/data/aeoPosts.js")).href);
 const { rewrittenFaqs } = await import(pathToFileURL(path.join(root, "src/data/rewrittenPosts.js")).href);
+const { postAccorpati } = await import(pathToFileURL(path.join(root, "src/data/postAccorpati.js")).href);
 const { enhanceContent, getPostFaqs } = await import(pathToFileURL(path.join(root, "src/data/postEnhancements.js")).href);
 
 const toIso = (value) => {
@@ -69,7 +70,7 @@ const toPostDB = (p) => ({
 const rawSources = [...rewrittenPosts, ...aeoPosts, ...blogPosts];
 const bySlug = new Map();
 for (const p of rawSources) {
-  if (p && p.status === "published" && p.slug && !bySlug.has(p.slug)) {
+  if (p && p.status === "published" && p.slug && !postAccorpati[p.slug] && !bySlug.has(p.slug)) {
     bySlug.set(p.slug, p);
   }
 }
