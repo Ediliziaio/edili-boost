@@ -73,6 +73,22 @@ const staticRoutes = [
     description: "Marketing Edile® lavora solo a percentuale sulle vendite. Nessun canone fisso, nessun anticipo. Se non vendiamo, non ci devi nulla.",
     keywords: pageKeywords.prezzi,
     h1: "Prezzi marketing a percentuale",
+    // Corpo statico della pagina: le regole del compenso come le dice la pagina React.
+    editorialContent: `
+      <section aria-labelledby="come-funziona-compenso">
+        <h2 id="come-funziona-compenso">Come funziona il compenso</h2>
+        <ul>
+          <li>Nessun canone fisso e nessun anticipo.</li>
+          <li>Si concorda un sistema di tracciamento delle vendite e, su quel volume, una percentuale.</li>
+          <li>La percentuale si applica solo alle commesse chiuse grazie ai contatti generati: se nel mese le vendite generate sono zero, non c'è fattura.</li>
+          <li>Il budget pubblicitario è a carico dell'impresa ed è gestito da Marketing Edile, che non ci guadagna sopra.</li>
+        </ul>
+      </section>
+      <section aria-labelledby="chi-fa-cosa">
+        <h2 id="chi-fa-cosa">Marketing Edile o ClientiEdili: chi fa cosa</h2>
+        <p><strong>Marketing Edile</strong> gestisce le campagne che portano richieste di preventivo ed è pagata a percentuale sulle vendite generate. Il budget pubblicitario è dell'impresa.</p>
+        <p><strong>ClientiEdili</strong>, dello stesso fondatore, costruisce la presenza online: sito web, scheda Google, SEO locale. Se il sito non c'è ancora, conviene partire da lì: <a href="https://clientiedili.com/servizi">i servizi di ClientiEdili</a>.</p>
+      </section>`,
   },
   {
     path: "/casi-studio",

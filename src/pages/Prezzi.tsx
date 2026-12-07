@@ -248,6 +248,21 @@ const Prezzi = () => {
           </div>
         </section>
 
+        <section className="py-12 border-t border-border" aria-labelledby="chi-fa-cosa">
+          <div className="container mx-auto px-4 max-w-3xl">
+            <h2 id="chi-fa-cosa" className="text-2xl md:text-3xl font-bold mb-4">Marketing Edile o ClientiEdili: chi fa cosa</h2>
+            <p className="text-foreground/80 mb-3">
+              <strong>Marketing Edile</strong> gestisce le campagne che portano richieste di preventivo ed è pagata a
+              percentuale sulle vendite generate. Il budget pubblicitario è dell'impresa.
+            </p>
+            <p className="text-foreground/80">
+              <strong>ClientiEdili</strong>, dello stesso fondatore, costruisce la presenza online: sito web, scheda Google,
+              SEO locale. Se il sito non c'è ancora, conviene partire da lì:{" "}
+              <a href="https://clientiedili.com/servizi" className="text-secondary underline">i servizi di ClientiEdili</a>.
+            </p>
+          </div>
+        </section>
+
         <PageFaq path="/prezzi" title="Domande frequenti sui prezzi e sul modello a percentuale" />
         <Footer />
       </main>
