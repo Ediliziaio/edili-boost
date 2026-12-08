@@ -15,6 +15,7 @@ import { resolveBlogImageUrl, webpCoverUrl } from '@/lib/blog-images';
 import { blogCovers } from '@/data/blogCovers.js';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import GooglePreferiti from '@/components/GooglePreferiti';
 
 export default function BlogPost() {
   const { slug } = useParams<{ slug: string }>();
@@ -215,6 +216,8 @@ export default function BlogPost() {
                     {post.reading_time} min di lettura
                   </span>
                 </div>
+
+                <GooglePreferiti />
               </motion.div>
             </div>
           </div>
