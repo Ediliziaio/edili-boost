@@ -4,7 +4,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 // Lo schema FAQPage di /offerta è emesso da Offerta.tsx via SEOHead (jsonLd).
 export const offertaFaqs = [
   { q: "Come funziona il modello a percentuale?", a: "Definiamo un sistema di tracciamento delle vendite. Su quel volume concordiamo una percentuale. Se il mese è a zero vendite generate da noi, non fatturiamo nulla." },
-  { q: "Quanto costa lavorare con voi?", a: "Non c'è canone fisso. Il costo è una percentuale sulle commesse generate e verificate." },
+  { q: "Quanto costa lavorare con voi?", a: "Non c'è canone fisso. Si parte dal 3% sulle commesse generate e verificate, e la percentuale scende man mano che il venduto cresce. Esempio: 100.000 € di commesse in un mese = 3.000 € di compenso. Il budget pubblicitario è a parte." },
   { q: "Come calcolate le vendite generate?", a: "Link dedicati, numeri tracciati, form con sorgente, codici CRM. Ogni contatto è registrato e attribuito in modo verificabile." },
   { q: "Chi paga la pubblicità?", a: "Il budget pubblicitario è a carico tuo, gestito da noi. Non guadagniamo sulla spesa — il nostro interesse è ottimizzarla." },
   { q: "Quanto tempo per i primi risultati?", a: "Primi contatti in 2–4 settimane. Primi preventivi chiusi entro il primo mese. I risultati scalano nei mesi successivi." },

@@ -146,7 +146,7 @@ export const pageFaqs = {
       },
       {
         "question": "Come funziona il pagamento a provvigione nel marketing edile?",
-        "answer": "Concordiamo una percentuale sulle vendite generate dal nostro lavoro. Le campagne portano lead, i lead diventano contratti firmati e solo su quei contratti maturiamo la provvigione. Nessun anticipo, nessun costo di attivazione: guadagniamo solo quando la tua impresa incassa."
+        "answer": "Si parte dal 3% sulle vendite generate dal nostro lavoro, e la percentuale scende man mano che il venduto cresce: con 100.000 € di commesse in un mese il compenso è di 3.000 €. Le campagne portano lead, i lead diventano contratti firmati e solo su quei contratti maturiamo la provvigione. Nessun anticipo, nessun costo di attivazione: guadagniamo solo quando la tua impresa incassa."
       },
       {
         "question": "Devo pagare un anticipo o un costo di setup iniziale?",

@@ -79,10 +79,15 @@ const staticRoutes = [
         <h2 id="come-funziona-compenso">Come funziona il compenso</h2>
         <ul>
           <li>Nessun canone fisso e nessun anticipo.</li>
-          <li>Si concorda un sistema di tracciamento delle vendite e, su quel volume, una percentuale.</li>
+          <li>Si concorda un sistema di tracciamento delle vendite. Si parte dal 3% sul venduto generato, e la percentuale scende man mano che il venduto cresce.</li>
           <li>La percentuale si applica solo alle commesse chiuse grazie ai contatti generati: se nel mese le vendite generate sono zero, non c'è fattura.</li>
           <li>Il budget pubblicitario è a carico dell'impresa ed è gestito da Marketing Edile, che non ci guadagna sopra.</li>
         </ul>
+      </section>
+      <section aria-labelledby="esempio-compenso">
+        <h2 id="esempio-compenso">Un esempio con i numeri</h2>
+        <p>In un mese le campagne portano richieste che diventano commesse firmate per 100.000 €. Al 3% il compenso di Marketing Edile è di 3.000 €. Il budget pubblicitario di quel mese si paga a parte, direttamente alle piattaforme.</p>
+        <p>Se nel mese le commesse generate sono zero, il compenso è zero. Se il venduto cresce, la percentuale scende: le soglie si fissano per iscritto all'inizio, insieme al modo in cui si tracciano le vendite. Contano solo le commesse che arrivano dai contatti generati dalle campagne.</p>
       </section>
       <section aria-labelledby="chi-fa-cosa">
         <h2 id="chi-fa-cosa">Marketing Edile o ClientiEdili: chi fa cosa</h2>

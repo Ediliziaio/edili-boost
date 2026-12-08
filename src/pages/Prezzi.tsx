@@ -156,7 +156,7 @@ const Prezzi = () => {
                       </span>
                       <span className="text-xl md:text-2xl text-foreground font-bold">sulle vendite che generiamo per te</span>
                     </div>
-                    <p className="text-foreground/80 mb-6 max-w-md mx-auto">Non paghi canoni fissi. La nostra percentuale si applica solo sulle commesse che chiudi grazie al nostro lavoro.</p>
+                    <p className="text-foreground/80 mb-6 max-w-md mx-auto">Non paghi canoni fissi. Si parte dal <strong>3% sul venduto</strong> che generiamo, e la percentuale scende man mano che il venduto cresce. Si applica solo sulle commesse che chiudi grazie al nostro lavoro.</p>
                     <div className="inline-flex items-center gap-2 px-4 py-2 bg-destructive/10 border border-destructive/30 rounded-full mb-6">
                       <Users className="w-4 h-4 text-destructive" />
                       <span className="text-sm font-bold text-destructive">Solo 3 posti disponibili questo mese</span>
@@ -245,6 +245,25 @@ const Prezzi = () => {
                 <p className="text-center text-muted-foreground italic text-lg">"Se non portiamo vendite, non ci devi nulla."</p>
               </div>
             </AnimatedSection>
+          </div>
+        </section>
+
+        <section className="py-12 border-t border-border" aria-labelledby="esempio-compenso">
+          <div className="container mx-auto px-4 max-w-3xl">
+            <h2 id="esempio-compenso" className="text-2xl md:text-3xl font-bold mb-4">Un esempio con i numeri</h2>
+            <p className="text-foreground/80 mb-3">
+              In un mese le campagne portano richieste che diventano commesse firmate per <strong>100.000 €</strong>.
+              Al 3% il compenso di Marketing Edile è di <strong>3.000 €</strong>. Il budget pubblicitario di quel mese
+              lo paghi a parte, direttamente alle piattaforme: non ci guadagniamo sopra.
+            </p>
+            <p className="text-foreground/80 mb-3">
+              Se nel mese le commesse generate sono zero, il compenso è zero. Se il venduto cresce, la percentuale
+              scende: le soglie si fissano per iscritto all'inizio, insieme al modo in cui si tracciano le vendite.
+            </p>
+            <p className="text-foreground/80">
+              Contano solo le commesse che arrivano dai contatti generati dalle campagne, verificate con il sistema di
+              tracciamento concordato. I clienti che avevi già, o che arrivano dal passaparola, restano tuoi.
+            </p>
           </div>
         </section>
 
