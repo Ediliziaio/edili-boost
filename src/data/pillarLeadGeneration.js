@@ -11,22 +11,26 @@ const blogAuthor = {
 export const pillarLeadGeneration = {
   id: "p3c4d5e6-f7a8-9012-cdef-345678901234",
   slug: "lead-generation-settore-edile-guida-2026",
-  title: "Lead Generation per il Settore Edile: la Guida Completa 2026",
+  title: "Lead generation per imprese edili nel 2027: dai contatti ai contratti",
   excerpt:
-    "Cos'è davvero la lead generation per un'azienda edile, come si costruisce un sistema che porta richieste qualificate ogni settimana, e i numeri da tenere d'occhio: costo per lead, tasso di qualifica, costo per contratto. La guida completa 2026.",
+    "Cos'è davvero la lead generation per un'azienda edile, come si costruisce un sistema che porta richieste qualificate ogni settimana, e i numeri da tenere d'occhio: costo per lead, tasso di qualifica, costo per contratto. Un esempio di calcolo per il 2027.",
   cover_image_url: "/blog-30-richieste-qualificate.jpg",
   author: blogAuthor,
   category: "marketing",
-  tags: ["lead generation", "settore edile", "lead qualificati", "acquisizione clienti", "funnel", "guida 2026"],
+  tags: ["lead generation", "settore edile", "lead qualificati", "acquisizione clienti", "funnel", "guida 2027"],
   published_at: "2026-08-06T09:00:00+00:00",
-  updated_at: null,
+  updated_at: "2026-12-13T10:00:00+01:00",
   reading_time: 12,
   featured: false,
   status: "published",
-  seo_title: "Lead Generation Settore Edile: Guida Completa 2026",
+  seo_title: "Lead generation edilizia 2027: costo per contratto",
   seo_description:
     "Lead generation per aziende edili: il sistema completo dall'offerta alla firma. Canali, landing, qualificazione, follow-up e i numeri da monitorare.",
   content: `
+<h2>Quale campagna conviene quando hai una sola squadra libera?</h2>
+<p>Immagina due campagne da 900 € ciascuna. La prima porta 45 richieste da 20 € e un solo lavoro firmato. La seconda ne porta 15 da 60 € e tre lavori firmati. Il costo pubblicitario per contratto è rispettivamente 900 € e 300 €. Se scegli solo in base al costo del contatto, premi la prima e rischi di tagliare la seconda.</p>
+<p>Ora aggiungi le giornate di squadra. Il primo lavoro lascia 3.300 € dopo i costi diretti e richiede sei giornate. Tolta la pubblicità restano 400 € al giorno. I tre lavori della seconda campagna lasciano insieme 5.400 € prima della pubblicità e richiedono quindici giornate. Restano 300 € al giorno. Se il limite è la disponibilità degli operai, la prima campagna torna interessante. Sono importi illustrativi prima delle spese generali.</p>
+<p>Per il piano 2027 crea una riga per richiesta e registra origine, data, esito, margine previsto e giornate necessarie. Confronta gruppi di richieste della stessa età, separando i preventivi ancora aperti. Poi usa il <a href="/blog/budget-marketing-edilizia-quanto-investire">calcolo del budget pubblicitario</a> per decidere quanto investire.</p>
 <h2>Cos'è la lead generation per un'azienda edile</h2>
 
 <p>La lead generation, per un'azienda del settore edile, è il sistema che trasforma sconosciuti della tua zona in <strong>richieste di preventivo qualificate</strong>: persone con un lavoro reale da fare, un budget compatibile e una tempistica definita. Non è "fare pubblicità": la pubblicità è solo uno degli ingranaggi. Un sistema di lead generation completo comprende l'offerta con cui ti presenti, i canali che portano traffico, la pagina che converte la visita in richiesta, il filtro che separa i clienti veri dai curiosi, e il follow-up che accompagna il contatto fino alla firma.</p>
