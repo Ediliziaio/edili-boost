@@ -59,8 +59,8 @@ const Index = () => {
   return (
     <>
       <SEOHead
-        title="Marketing Aziende Edili e Serramenti"
-        description="Marketing Edile® porta clienti qualificati a imprese edili e serramentisti. Solo a percentuale sulle vendite. 47+ aziende, €60M+ generati."
+        title="Marketing per imprese edili e serramentisti"
+        description="Dalla richiesta di preventivo al contratto. Scopri come Marketing Edile organizza campagne, qualificazione dei contatti e sopralluoghi per imprese edili e serramentisti."
         keywords={siteConfig.pageKeywords.home}
         url={siteConfig.url}
         jsonLd={schemas}
@@ -74,7 +74,12 @@ const Index = () => {
         <UncomfortableQuestionSection />
         <DifferentialSection />
         <SistemaInDirettaSection />
-        <MethodSection />
+        <section className="mx-auto max-w-3xl px-6 py-10" aria-labelledby="esempio-operativo">
+              <h2 id="esempio-operativo" className="text-2xl font-bold leading-tight">Quanto costa ottenere un lavoro firmato?</h2>
+              <p className="my-4 leading-relaxed">Due campagne per ristrutturazioni spendono 1.200 € ciascuna. La prima genera 60 richieste e un contratto. La seconda porta 24 richieste e tre contratti. Il contatto costa rispettivamente 20 e 50 €, ma per acquisire un lavoro spendi 1.200 € nel primo caso e 400 € nel secondo.</p><p className="my-4 leading-relaxed">Per fare lo stesso confronto in azienda, segna la provenienza di ogni richiesta e seguila fino a sopralluogo, preventivo e firma. Confronta gruppi di contatti che hanno avuto lo stesso tempo per decidere e verifica il margine dei lavori acquisiti prima di aumentare la spesa.</p>
+              <a className="font-semibold underline underline-offset-4" href="/contattaci">Valuta con noi le tue campagne</a>
+            </section>
+            <MethodSection />
         <StatsSection />
         <TestimonialsSection />
         <WhatWeDoSection />

@@ -49,10 +49,11 @@ const staticRoutes = [
   seoConsulting,
   {
     path: "/",
-    title: "Marketing Aziende Edili e Serramenti",
-    description: "Marketing Edile® porta clienti qualificati a imprese edili e serramentisti. Solo a percentuale sulle vendite. 47+ aziende, €60M+ generati.",
+    title: "Marketing per imprese edili e serramentisti",
+    description: "Dalla richiesta di preventivo al contratto. Scopri come Marketing Edile organizza campagne, qualificazione dei contatti e sopralluoghi per imprese edili e serramentisti.",
     keywords: pageKeywords.home,
     h1: "Marketing per aziende edili e serramenti",
+    editorialContent: "<section class=\"mx-auto max-w-3xl px-6 py-10\" aria-labelledby=\"esempio-operativo\">\n              <h2 id=\"esempio-operativo\" class=\"text-2xl font-bold leading-tight\">Quanto costa ottenere un lavoro firmato?</h2>\n              <p class=\"my-4 leading-relaxed\">Due campagne per ristrutturazioni spendono 1.200 € ciascuna. La prima genera 60 richieste e un contratto. La seconda porta 24 richieste e tre contratti. Il contatto costa rispettivamente 20 e 50 €, ma per acquisire un lavoro spendi 1.200 € nel primo caso e 400 € nel secondo.</p><p class=\"my-4 leading-relaxed\">Per fare lo stesso confronto in azienda, segna la provenienza di ogni richiesta e seguila fino a sopralluogo, preventivo e firma. Confronta gruppi di contatti che hanno avuto lo stesso tempo per decidere e verifica il margine dei lavori acquisiti prima di aumentare la spesa.</p>\n              <a class=\"font-semibold underline underline-offset-4\" href=\"/contattaci\">Valuta con noi le tue campagne</a>\n            </section>",
   },
   {
     ...blogPage,
@@ -323,7 +324,7 @@ function websiteSchema() {
     "@id": `${siteUrl}/#website`,
     name: siteName,
     url: siteUrl,
-    description: "Marketing Edile® porta clienti qualificati a imprese edili e serramentisti. Solo a percentuale sulle vendite. 47+ aziende, €60M+ generati.",
+    description: "Dalla richiesta di preventivo al contratto. Scopri come Marketing Edile organizza campagne, qualificazione dei contatti e sopralluoghi per imprese edili e serramentisti.",
     inLanguage: "it-IT",
     publisher: { "@id": `${siteUrl}/#organization` },
   };
@@ -340,7 +341,7 @@ function organizationSchema() {
     legalName: "Domus Group S.r.l.",
     url: siteUrl,
     logo: `${siteUrl}/logo.png`,
-    description: "Marketing Edile® porta clienti qualificati a imprese edili e serramentisti. Solo a percentuale sulle vendite. 47+ aziende, €60M+ generati.",
+    description: "Dalla richiesta di preventivo al contratto. Scopri come Marketing Edile organizza campagne, qualificazione dei contatti e sopralluoghi per imprese edili e serramentisti.",
     foundingDate: "2018",
     founder: { "@type": "Person", name: "Florin Andriciuc", jobTitle: "Fondatore & CEO" },
     address: {
