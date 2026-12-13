@@ -1104,7 +1104,7 @@ const baseBlogPosts: StaticBlogPost[] = [
     status: "published",
     seo_title: "Controllo Gestione Edilizia | 3 Numeri Chiave",
     seo_description: "Come implementare il controllo di gestione nell'edilizia. Margine di contribuzione, costo orario reale e break-even: i 3 numeri da conoscere.",
-    content: `
+    content: `<h2>Come leggere il pareggio in giorni di squadra</h2><p>Immagina costi fissi mensili per 12.000 € e un contributo medio di 800 € a giornata dopo i costi variabili. Servono quindici giornate fatturabili per coprire i costi fissi. Se il calendario ne consente dodici, restano 2.400 € da recuperare. Prima di aumentare la pubblicità verifica se il limite è la domanda oppure la disponibilità della squadra.</p><p><a href='/blog/controllo-margini-cantiere-marketing-edile'>Il costo dei sopralluoghi persi</a></p>
 <h2>Perche il controllo di gestione e fondamentale per le aziende edili</h2>
 
 <p>La maggior parte delle aziende edili italiane non ha un <strong>controllo di gestione</strong>. Il titolare sa quanto fattura, sa piu o meno quanto spende, e alla fine dell'anno chiede al commercialista "come e andata?". Se la risposta e positiva, tira un sospiro di sollievo. Se e negativa, cerca di capire dove ha sbagliato. Ma a quel punto e troppo tardi: l'anno e finito e i soldi sono stati spesi.</p>
@@ -2858,7 +2858,7 @@ const baseBlogPosts: StaticBlogPost[] = [
     status: "published",
     seo_title: "Preventivi Edilizia: Come Presentarli e Chiudere",
     seo_description: "Scopri il metodo in 7 fasi per presentare preventivi nell'edilizia che chiudono. Smetti di perdere vendite per come presenti il prezzo ai clienti.",
-    content: `
+    content: `<h2>Mostrare il costo di una scelta senza confondere il totale</h2><p>Se la proposta base è di 18.500 € e la finitura alternativa costa 1.200 € in più, mostra anche il totale aggiornato di 19.700 € a parità di trattamento fiscale. Evidenzia quale voce viene sostituita. Chiedi al cliente di scegliere la versione che vuole approfondire prima di discutere uno sconto.</p><p><a href='/blog/preventivi-ristrutturazione-come-presentarli'>Il confronto tra due offerte per lo stesso bagno</a></p>
 <p>Ogni settimana, centinaia di imprese edili, serramentisti e aziende di ristrutturazioni inviano preventivi che non torneranno mai indietro. Il problema, nella stragrande maggioranza dei casi, non è il prezzo. È come il preventivo viene presentato, quando viene inviato, e cosa succede dopo l'invio. In questo articolo analizziamo un metodo strutturato in 7 fasi per trasformare i tuoi preventivi in contratti firmati.</p>
 
 <h2>Fase 1: Qualifica il cliente prima di investire tempo nel preventivo</h2>
