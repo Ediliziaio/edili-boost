@@ -544,7 +544,7 @@ function verticalLandingHtml(page) {
     + '<h3>Le informazioni da preparare</h3>' + list(page.brief.inputs)
     + '<h3>I numeri da seguire</h3>' + list(page.brief.metrics)
     + '<h3>Un esempio di percorso</h3><p>' + esc(page.brief.example) + '</p></section>'
-    + '<p><a href="/#candidati">Candidati ora</a> · <a href="/casi-studio">Vedi casi studio</a></p>';
+    + '<p><a href="/contattaci">Candidati ora</a> · <a href="/casi-studio">Vedi casi studio</a></p>';
 }
 
 /* Pulsante «Aggiungi ai preferiti su Google»: solo nelle pagine articolo, nell'HTML
