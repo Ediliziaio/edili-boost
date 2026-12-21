@@ -2,6 +2,7 @@
 // Mappa slug -> path. Usata da BlogCard, BlogPost e dal prerender per og:image.
 // 93 copertine.
 export const blogCovers = {
+  "google-ads-serramenti-lead-duplicati": "/blog-covers/google-ads-serramenti-lead-duplicati.jpg",
   "google-ads-coibentazione-sottotetto-richieste": "/blog-covers/google-ads-coibentazione-sottotetto-richieste.jpg",
   "google-ads-fotovoltaico-capannoni-tetto-locazione": "/blog-covers/google-ads-fotovoltaico-capannoni-tetto-locazione.jpg",
   "google-ads-ristrutturazione-casa-abitata-per-fasi": "/blog-covers/google-ads-ristrutturazione-casa-abitata-per-fasi.jpg",
