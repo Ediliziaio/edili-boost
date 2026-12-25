@@ -1,10 +1,18 @@
 export const seoConsulting = {
   "path": "/consulenza-seo-imprese-edili",
-  "title": "Consulenza SEO per imprese edili",
-  "h1": "Consulenza SEO per imprese edili: dalla ricerca al contatto giusto",
+  "title": "Consulenza SEO per imprese edili e serramentisti",
+  "h1": "Consulenza SEO per imprese edili e serramentisti",
   "description": "Un percorso SEO per imprese edili: analisi del sito, ricerche locali, pagine dei servizi e misurazione delle richieste. Scopri cosa valutare prima di iniziare.",
   "intro": "La consulenza SEO aiuta a rendere trovabili e comprensibili i servizi della tua impresa nelle zone in cui lavori. Marketing Edile parte dalle ricerche e dai dati disponibili, distingue i problemi tecnici dai contenuti mancanti e collega le richieste al processo commerciale. Nessuna posizione su Google è garantita.",
   "sections": [
+    {
+      "title": "Come misurare la SEO di uno showroom di serramenti",
+      "text": "Chi cerca una finestra in PVC con posa vuole sapere se raggiungi il suo comune, cosa comprende il prezzo e quando puoi fare il sopralluogo. Partiamo dalle richieste ricevute dallo showroom e confrontiamole con le pagine che Google mostra in zona. Se una pagina porta telefonate per riparazioni che non esegui, chiarisci subito i lavori ammessi. Se porta richieste di sostituzione, segui ogni contatto fino al rilievo delle misure, al preventivo e alla firma."
+    },
+    {
+      "title": "Una prova con i numeri dello showroom",
+      "text": "Esempio illustrativo. In un mese arrivano 18 richieste dalla ricerca organica. Sei riguardano zone non servite e quattro lavori che lo showroom non esegue. Delle otto richieste utili, cinque diventano sopralluoghi e due si chiudono con un ordine. Il mese successivo confronta le richieste utili sul totale e gli ordini a parità di giorni trascorsi dal primo contatto. Tieni separati i clienti già acquisiti."
+    },
     {
       "title": "Prima la diagnosi: che cosa impedisce al sito di lavorare",
       "text": "Si controllano scansione, indicizzazione, canonical, errori e pagine effettivamente mostrate su Google. In Search Console si separano le ricerche del marchio da quelle dei servizi: una home visibile per il nome aziendale non dimostra che il sito intercetti chi cerca un intervento. Il risultato iniziale è un elenco di problemi con URL, evidenza, impatto e priorità, non un punteggio privo di spiegazione."

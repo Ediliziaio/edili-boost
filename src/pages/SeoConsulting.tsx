@@ -37,7 +37,7 @@ export default function SeoConsulting() {
           {page.faqs.map(faq => <details key={faq.question} className="border-b border-border py-5"><summary className="cursor-pointer font-semibold">{faq.question}</summary><p className="mt-4 text-muted-foreground leading-relaxed">{faq.answer}</p></details>)}
         </section>
         <nav aria-label="Approfondimenti SEO" className="flex flex-col gap-4">{page.links.map(link => <Link className="text-secondary underline underline-offset-4" key={link.href} to={link.href}>{link.label}</Link>)}</nav>
-        <p className="pt-6 text-sm text-muted-foreground">Riferimenti: <a className="underline" href="https://support.google.com/business/answer/3038177?hl=it">linee guida Google per le attività locali</a> e <a className="underline" href="https://developers.google.com/search/docs/appearance/ai-features">documentazione Google sulle funzionalità AI</a>. Pagina aggiornata il 7 novembre 2026.</p>
+        <p className="pt-6 text-sm text-muted-foreground">Riferimenti: <a className="underline" href="https://support.google.com/business/answer/3038177?hl=it">linee guida Google per le attività locali</a> e <a className="underline" href="https://developers.google.com/search/docs/appearance/ai-features">documentazione Google sulle funzionalità AI</a>. Pagina aggiornata il 25 dicembre 2026.</p>
       </div>
     </main><Footer />
   </>;
